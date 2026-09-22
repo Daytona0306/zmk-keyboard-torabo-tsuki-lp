@@ -85,7 +85,7 @@ manifest:
     # DYA inertia scroll ランタイム (Phase2b: RAM+永続化)。
     - name: zmk-feature-inertia-config
       remote: Daytona0306
-      revision: e9af62d6d7a7218725e165fd4b7966c03c45b7ec  # track: main
+      revision: 524cd4811f137fb128ad28a8d1460c8ed91f3b40  # track: main
     - name: zmk-feature-cdc-acm-bootloader-trigger
       remote: sekigon-gonnoc
       revision: 37ca1ef9e42d62040387590542585da033d12571  # track: main
