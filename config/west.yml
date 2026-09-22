@@ -28,7 +28,7 @@ manifest:
     # 旧 v0.3-branch+dya は Zephyr 3.5 だったのでメジャー更新にあたる。
     - name: zmk
       remote: Daytona0306
-      revision: dya-holdtap-hook  # track: dya-holdtap-hook (TODO: SHA pin after push)
+      revision: c1a3bb199362f9a8ab160c1d73fd2e0c5dec6080  # track: dya-holdtap-hook
       import: app/west.yml
 
     # ── ボード ──────────────────────────────────────────────────
@@ -78,10 +78,10 @@ manifest:
     - name: zmk-driver-hires-dial
       remote: Daytona0306
       revision: 2451549d173e45285e50de0f61bcd5ad6d910871  # track: zmk-main-endpoints
-    # DYA hold-tap timing ランタイム (Phase2a: RAMのみ)。revision は初回push後にSHA固定する。
+    # DYA hold-tap timing ランタイム (Phase2a: RAMのみ)。
     - name: zmk-feature-holdtap-config
       remote: Daytona0306
-      revision: main  # track: main (TODO: SHA pin)
+      revision: 8d12aaecf6d0a1041561b451da558e511a8babe7  # track: main
     - name: zmk-feature-cdc-acm-bootloader-trigger
       remote: sekigon-gonnoc
       revision: 37ca1ef9e42d62040387590542585da033d12571  # track: main
