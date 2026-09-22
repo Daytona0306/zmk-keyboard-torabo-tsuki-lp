@@ -82,6 +82,10 @@ manifest:
     - name: zmk-feature-holdtap-config
       remote: Daytona0306
       revision: 0538922ce0e599d0ea9f49650e80f7003ec9c9c0  # track: main
+    # DYA inertia scroll ランタイム (Phase2b: RAM+永続化)。
+    - name: zmk-feature-inertia-config
+      remote: Daytona0306
+      revision: 524cd4811f137fb128ad28a8d1460c8ed91f3b40  # track: main
     - name: zmk-feature-cdc-acm-bootloader-trigger
       remote: sekigon-gonnoc
       revision: 37ca1ef9e42d62040387590542585da033d12571  # track: main
@@ -192,8 +196,8 @@ manifest:
       remote: ssbb
       revision: c240ceaf353d3138bea7695eef17049b7ade995b  # track: v1
     - name: zmk-input-processor-scroll-inertia
-      remote: mjmjm0101
-      revision: f7dadefee453d555fe066d13a3de3bb60739b45e  # track: main
+      remote: Daytona0306
+      revision: 8e6b50f5ce9efd200c89d59fde7cbe5143e4857c  # track: dya-inertia-hook
 
     # ── LED (BMP Boost LED Extender) ────────────────────────────
     # 3色LED を叩くウィジェット。snippets/led-plus が使う。
