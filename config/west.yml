@@ -27,8 +27,8 @@ manifest:
     # ベースは ZMK v0.4 系 (Zephyr 4.1 / HWMv2)。
     # 旧 v0.3-branch+dya は Zephyr 3.5 だったのでメジャー更新にあたる。
     - name: zmk
-      remote: cormoran
-      revision: e5c9b6915b56801193e359dd9bad4a167ce0d1b8  # track: main+dya
+      remote: Daytona0306
+      revision: c1a3bb199362f9a8ab160c1d73fd2e0c5dec6080  # track: dya-holdtap-hook
       import: app/west.yml
 
     # ── ボード ──────────────────────────────────────────────────
@@ -78,6 +78,10 @@ manifest:
     - name: zmk-driver-hires-dial
       remote: Daytona0306
       revision: 2451549d173e45285e50de0f61bcd5ad6d910871  # track: zmk-main-endpoints
+    # DYA hold-tap timing ランタイム (Phase2a: RAMのみ)。
+    - name: zmk-feature-holdtap-config
+      remote: Daytona0306
+      revision: 0538922ce0e599d0ea9f49650e80f7003ec9c9c0  # track: main
     - name: zmk-feature-cdc-acm-bootloader-trigger
       remote: sekigon-gonnoc
       revision: 37ca1ef9e42d62040387590542585da033d12571  # track: main
