@@ -81,7 +81,7 @@ manifest:
     # DYA hold-tap timing ランタイム (Phase2a: RAMのみ)。
     - name: zmk-feature-holdtap-config
       remote: Daytona0306
-      revision: 7e12fbf81bb0294f201d90e04cc608e61f43595c  # track: main
+      revision: 0538922ce0e599d0ea9f49650e80f7003ec9c9c0  # track: main
     - name: zmk-feature-cdc-acm-bootloader-trigger
       remote: sekigon-gonnoc
       revision: 37ca1ef9e42d62040387590542585da033d12571  # track: main
