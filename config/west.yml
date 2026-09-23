@@ -78,10 +78,10 @@ manifest:
     - name: zmk-driver-hires-dial
       remote: Daytona0306
       revision: 2451549d173e45285e50de0f61bcd5ad6d910871  # track: zmk-main-endpoints
-    # DYA hold-tap timing ランタイム。idle DT seedはidle-dt-seed枝で検証中。
+    # DYA hold-tap timing ランタイム。
     - name: zmk-feature-holdtap-config
       remote: Daytona0306
-      revision: 0e263cd9a09cf4568ec8f4119af3a138aba71022  # track: idle-dt-seed
+      revision: 0e263cd9a09cf4568ec8f4119af3a138aba71022  # track: main
     # DYA inertia scroll ランタイム (Phase2b: RAM+永続化)。
     - name: zmk-feature-inertia-config
       remote: Daytona0306
