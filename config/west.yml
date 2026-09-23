@@ -78,10 +78,10 @@ manifest:
     - name: zmk-driver-hires-dial
       remote: Daytona0306
       revision: 2451549d173e45285e50de0f61bcd5ad6d910871  # track: zmk-main-endpoints
-    # DYA hold-tap timing ランタイム。flavor dropdownはflavor-options枝で検証中。
+    # DYA hold-tap timing ランタイム。
     - name: zmk-feature-holdtap-config
       remote: Daytona0306
-      revision: e35ffb360e0adb81fc5f9f33728b415bd3c7e959  # track: flavor-options
+      revision: e35ffb360e0adb81fc5f9f33728b415bd3c7e959  # track: main
     # DYA inertia scroll ランタイム (Phase2b: RAM+永続化)。
     - name: zmk-feature-inertia-config
       remote: Daytona0306
