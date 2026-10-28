@@ -200,7 +200,7 @@ manifest:
     #   right.overlay の scroll_inertia_free で pause-mod を使っている。
     - name: zmk-input-processor-scroll-inertia
       remote: Daytona0306
-      revision: 83bf778b90b3b0f242c460cd74823ca50ac2fec8  # track: ccr-e2781b20-71g98d
+      revision: 83bf778b90b3b0f242c460cd74823ca50ac2fec8  # track: dya-inertia-hook
 
     # ── LED (BMP Boost LED Extender) ────────────────────────────
     # 3色LED を叩くウィジェット。snippets/led-plus が使う。
